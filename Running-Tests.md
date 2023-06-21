@@ -24,6 +24,24 @@ Developers can also use the OxygenXML IDE to validate a document instance with J
 
 ![image](https://github.com/usnistgov/metaschema/assets/94922603/3fac9514-af34-4ef4-b136-3a714aa082df)
 
-
-
 ## XSpec Tests
+
+A developer can use the [the XSpec CLI for Linux, macOS, and Windows environments](https://github.com/xspec/xspec/wiki/Running-Scenarios#shellbatch-scripts) to run the tests or opt to run them using the scenario runner integrated into the OxygenXML IDE. To do the latter, review the following steps.
+
+1. Open the relevant XSpec file in the IDE.
+ 
+![image](https://github.com/usnistgov/metaschema/assets/94922603/d5d0837b-cb39-4b57-aeb0-8f48b5b22448)
+
+2. Select the default XSpec runner (in step 3) to open the HTML-based report in your default browser or use the integrated [XSpec Helper Plugin](https://www.oxygenxml.com/doc/versions/25.1/ug-editor/topics/xspec-helper-view-addon.html) to view the results integrated into the IDE.
+
+3. For the default XSpec runner, click the Configuration Transformation Scenarios wizard and select the XSpec file, then click the Apply Associated button.
+
+![image](https://github.com/usnistgov/metaschema/assets/94922603/18d480c7-36ed-4620-b141-21d0584a6966)
+
+![image](https://github.com/usnistgov/metaschema/assets/94922603/d4ca8bf0-62d5-4a56-a6d9-4f30d6b46cca)
+
+4. Select the Window > Show View > XSpec Helper options in the ribbon menu. Then click the green play button specifically in the plugin to review results.
+
+![image](https://github.com/usnistgov/metaschema/assets/94922603/fd2676ac-eead-42f9-ae80-24ebf808a5be)
+
+![image](https://github.com/usnistgov/metaschema/assets/94922603/9df3941b-e00e-4bb0-8e19-984e4750c61a)
